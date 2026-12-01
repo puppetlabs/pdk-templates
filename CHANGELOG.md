@@ -5,9 +5,24 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) and this project adheres to [Semantic Versioning](http://semver.org).
 
-## [v4.0.1](https://github.com/puppetlabs/pdk-templates/tree/v4.0.1) - 2026-10-05
+## [v4.1.0](https://github.com/puppetlabs/pdk-templates/tree/v4.1.0) - 2026-12-01
 
-[Full Changelog](https://github.com/puppetlabs/pdk-templates/compare/4.0.0...v4.0.1)
+[Full Changelog](https://github.com/puppetlabs/pdk-templates/compare/4.0.1...v4.1.0)
+
+### Added
+
+- (CAT-2948) Switch to rspec-puppetlabs-facts and puppetlabs-facterdb [#681](https://github.com/puppetlabs/pdk-templates/pull/681) ([david22swan](https://github.com/david22swan))
+- (MODULES-11968) Make the nightly workflow cron configurable [#677](https://github.com/puppetlabs/pdk-templates/pull/677) ([imaqsood](https://github.com/imaqsood))
+
+### Fixed
+
+- (MODULES-12062) Start fork acceptance only on the labeling event [#680](https://github.com/puppetlabs/pdk-templates/pull/680) ([imaqsood](https://github.com/imaqsood))
+- (MODULES-12061) Exclude Puppet's :true/:false idiom from Lint/BooleanSymbol [#679](https://github.com/puppetlabs/pdk-templates/pull/679) ([imaqsood](https://github.com/imaqsood))
+- (MODULES-12058) Merge todo excludes with profile excludes in .rubocop.yml [#678](https://github.com/puppetlabs/pdk-templates/pull/678) ([imaqsood](https://github.com/imaqsood))
+
+## [4.0.1](https://github.com/puppetlabs/pdk-templates/tree/4.0.1) - 2026-10-05
+
+[Full Changelog](https://github.com/puppetlabs/pdk-templates/compare/4.0.0...4.0.1)
 
 ### Fixed
 
